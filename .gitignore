@@ -1,0 +1,27 @@
+# Repo giao trinh goc (giu rieng de khong bi long git repo)
+ai-engineering-from-scratch/
+
+# Moi truong ao & cache Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Cau hinh editor & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Bi mat / API keys (tuyet doi khong commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Log tam
+*.log
