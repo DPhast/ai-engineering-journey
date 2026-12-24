@@ -39,7 +39,7 @@
 | [x] | 001 | `2026-12-21` (T2) | **PY-01** Biến, kiểu dữ liệu, phép toán, f-string & neuron tuyến tính *(Chạy + sửa `day01_hello_ai.py`, tự viết bài tính điểm TB & 5 bài phép toán nhỏ)* | 180p |
 | [x] | 002 | `2026-12-22` (T3) | **PY-02** Điều kiện `if/elif/else` & vòng lặp `for/while` *(Tự viết `day02_loops.py`: mô phỏng giảm `loss`, đếm số chia hết 3/5, bảng cửu chương)* | 180p |
 | [x] | 003 | `2026-12-23` (T4) | **PY-03** Hàm (`def`), tham số mặc định, `return` & type hints *(Tự viết `day03_functions.py`: `normalize()`, `predict_linear()`, tách hàm nhỏ)* | 180p |
-| [ ] | 004 | `2026-12-24` (T5) | **PY-04** `list`, `tuple`, `dict`, `set` & list comprehension *(Tự viết `day04_collections.py`: dot product với `zip()`, đếm từ Bag-of-Words)* | 180p |
+| [x] | 004 | `2026-12-24` (T5) | **PY-04** `list`, `tuple`, `dict`, `set` & list comprehension *(Tự viết `day04_collections.py`: dot product với `zip()`, đếm từ Bag-of-Words)* | 180p |
 | [ ] | 005 | `2026-12-25` (T6) | **PY-05** Đọc/ghi file text, CSV, JSON & `try/except` *(Tự viết `day05_files_json.py`: lưu/đọc `config.json`, đọc CSV tính điểm an toàn)* | 180p |
 | [ ] | 006 | `2026-12-26` (T7) | **PY-06** `class`, `@dataclass` & tổ chức module *(Tự viết `day06_classes.py`: `@dataclass Sample`, `CounterModel` (`fit`/`predict`))* | 180p |
 | [ ] | 007 | `2026-12-27` (CN) | **PY-07** Tổng hợp Tuần 1 & nhập môn NumPy *(Tự viết `day07_numpy_intro.py`: benchmark dot product 100k phần tử & z-score normalize)* | 180p |

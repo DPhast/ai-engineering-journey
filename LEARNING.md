@@ -115,7 +115,7 @@ Repo gốc có **542 bài học** (~1.170+ giờ nếu làm hết mọi nhánh v
 | 01 | `2026-12-21` | **PY-01:** Biến, kiểu dữ liệu, phép toán, f-string & neuron tuyến tính | `my-practice/00-python-basics/Day01/` | [x] |
 | 02 | `2026-12-22` | **PY-02:** Điều kiện `if/elif/else` & vòng lặp `for/while` | `my-practice/00-python-basics/Day02/` | [x] |
 | 03 | `2026-12-23` | **PY-03:** Hàm (`def`), tham số mặc định, `return` & type hints | `my-practice/00-python-basics/Day03/` | [x] |
-| 04 | `2026-12-24` | **PY-04:** `list`, `tuple`, `dict`, `set` & list comprehension | `my-practice/00-python-basics/day04_collections.py` | [ ] |
+| 04 | `2026-12-24` | **PY-04:** `list`, `tuple`, `dict`, `set` & list comprehension | `my-practice/00-python-basics/Day04/` | [x] |
 | 05 | `2026-12-25` | **PY-05:** Đọc/ghi file text, CSV, JSON & `try/except` | `my-practice/00-python-basics/day05_files_json.py` | [ ] |
 | 06 | `2026-12-26` | **PY-06:** `class`, `@dataclass` & tổ chức module | `my-practice/00-python-basics/day06_classes.py` | [ ] |
 | 07 | `2026-12-27` | **PY-07:** Tổng hợp Tuần 1 & nhập môn NumPy | `my-practice/00-python-basics/day07_numpy_intro.py` | [ ] |
@@ -140,6 +140,7 @@ Repo gốc có **542 bài học** (~1.170+ giờ nếu làm hết mọi nhánh v
 | 2026-12-21 | PY-01 (Day01 — 6/6 file) | 2/3 | Hoàn thành trọn 6/6 bài thực hành (tự tách thư mục `Day01/`); đã hiểu lỗi hoa/thường `doF` và sai số dấu phẩy động. Cần ôn lại thứ tự ưu tiên `/` và `*`. |
 | 2026-12-22 | PY-02 (Day02 — 4/4 file) | 2/3 | Hoàn thành 4/4 bài (tự dùng trước `list.append()`, vòng lặp lồng nhau & quét threshold); đã sửa lỗi f-string & thêm chốt 20 vòng. Đã qua warm-up `/` vs `*` và `(-3.0)**2`. Cần ôn `and` vs `or` trong điều kiện dừng `while`. |
 | 2026-12-23 | PY-03 (Day03 — 4/4 file) | 3/3 | Đạt điểm tuyệt đối 3/3! Chạy sạch cả 4 bài hàm/unpacking/chặn `high==low`; đã chinh phục dứt điểm `or` vs `and`, `print()` vs `return` (`None`), và `step < max_steps`. |
+| 2026-12-24 | PY-04 (Day04 — 4/4 file) | 3/3 | Đạt điểm tuyệt đối 3/3 lần 2 liên tiếp! Hoàn thành dot product (phát hiện bẫy `0,5` + `zip()` và áp dụng ngay `strict=True`), Bag-of-Words, list comprehension (`enumerate start=1`) và copy trap. |
 
 ## Review queue
 *(Trống — ghi lại những bài hoặc câu quiz bị sai/chưa chắc để ôn lại sau 3–7 ngày)*
