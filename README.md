@@ -3,7 +3,7 @@
 Hành trình tự học **AI Engineering từ con số 0** (Python → Toán nền tảng → Machine Learning → Deep Learning → NLP & Transformers → LLMs từ gốc → LLM Engineering & MCP → AI Agents → Production & Capstones).
 
 - **Thời gian:** `2026-12-21` → `2027-05-01` (**132 ngày liên tục · 3 giờ/ngày**)
-- **Tiến độ hiện tại:** **4 / 132 ngày** *(cập nhật ngày `2026-12-24`)*
+- **Tiến độ hiện tại:** **5 / 132 ngày** *(cập nhật ngày `2026-12-25`)*
 - **Giáo trình tham khảo:** [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) *(được ignore riêng trong `.gitignore`)*
 
 ## Cấu trúc repository
@@ -18,7 +18,8 @@ Hành trình tự học **AI Engineering từ con số 0** (Python → Toán n�
         ├── Day01/        # Biến, kiểu dữ liệu, phép toán, f-string & neuron tuyến tính
         ├── Day02/        # Rẽ nhánh if/elif/else & vòng lặp for/while
         ├── Day03/        # Hàm (def), tham số mặc định, return & tuple unpacking
-        └── Day04/        # list, tuple, dict, set, zip(strict=True), dot product & BoW
+        ├── Day04/        # list, tuple, dict, set, zip(strict=True), dot product & BoW
+        └── Day05/        # pathlib.Path, đọc/ghi text, CSV bẩn, JSON & try/except
 ```
 
 ## Mục tiêu các chặng lớn
