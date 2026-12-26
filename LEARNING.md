@@ -142,6 +142,7 @@ Repo gốc có **542 bài học** (~1.170+ giờ nếu làm hết mọi nhánh v
 | 2026-12-23 | PY-03 (Day03 — 4/4 file) | 3/3 | Đạt điểm tuyệt đối 3/3! Chạy sạch cả 4 bài hàm/unpacking/chặn `high==low`; đã chinh phục dứt điểm `or` vs `and`, `print()` vs `return` (`None`), và `step < max_steps`. |
 | 2026-12-24 | PY-04 (Day04 — 4/4 file) | 3/3 | Đạt điểm tuyệt đối 3/3 lần 2 liên tiếp! Hoàn thành dot product (phát hiện bẫy `0,5` + `zip()` và áp dụng ngay `strict=True`), Bag-of-Words, list comprehension (`enumerate start=1`) và copy trap. |
 | 2026-12-25 | PY-05 (Day05 — 4/4 file) | 3/3 | Đạt điểm tuyệt đối 3/3 lần 3 liên tiếp! Hoàn thành JSON config, CSV bẩn + `try/except ValueError`, nối log text và `load_json_safe` test đủ 3 trường hợp (đã chỉnh `open(csv_path, ...)` và dọn file rác). |
+| 2026-12-26 | PY-06 (Day06 — bản mẫu giữ chuỗi) | — | Hoàn thiện khung `models.py` + 3 bài `Day06/` sát giờ 00:00 để giữ chuỗi GitHub; chưa tick `[x]`, chờ tự ôn, làm lại và trả lời câu dự đoán + quiz ngày `2026-12-27`. |
 
 ## Review queue
-*(Trống — ghi lại những bài hoặc câu quiz bị sai/chưa chắc để ôn lại sau 3–7 ngày)*
+- **PY-06** — Tự ôn lại và tự gõ lại `models.py`, `day06_bai1_baseline.py`, `day06_bai2_neuron_class.py`, `day06_bai3_dataclass_config.py` + trả lời câu dự đoán `Counter` & quiz chốt PY-06 (`2026-12-27`).
